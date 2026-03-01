@@ -27,10 +27,4 @@ The platform allows employers to post jobs and manage applications, while job se
 
 ---
 
-## ⚙️ Installation & Setup
-
-```bash
-git clone https://github.com/ashok9109/WorkOn-Internship-Project.git
-cd WorkOn-Internship-Project
-npm install
 
