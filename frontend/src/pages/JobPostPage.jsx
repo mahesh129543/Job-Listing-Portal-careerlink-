@@ -2,7 +2,7 @@ import React, { useEffect, useState } from "react";
 import { Link } from "react-router";
 import { delelteJobPostApi, getMyJobPostApi } from "../apis/jobApi";
 import { toast } from "react-toastify";
-import Contact from "../components/Contact";
+// import Contact from "../components/Contact";
 import Footer from "../components/Footer";
 
 const JobPostPage = () => {
@@ -547,7 +547,7 @@ const JobPostPage = () => {
         </div>
       </div>
 
-      <Contact />
+      {/* <Contact /> */}
       <Footer />
     </>
   );

@@ -3,7 +3,7 @@ import { useSelector } from "react-redux";
 import { Link, useNavigate } from "react-router";
 import { toast } from "react-toastify";
 import Footer from "../components/Footer";
-import Contact from "../components/Contact";
+// import Contact from "../components/Contact";
 import {
   delelteJobPostApi,
   getMyJobPostApi,
@@ -506,7 +506,7 @@ const DeshboardPage = () => {
         </div>
       </section>
 
-      <Contact />
+      {/* <Contact /> */}
       <Footer />
     </>
   );

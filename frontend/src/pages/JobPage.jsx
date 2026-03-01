@@ -1,4 +1,4 @@
-import Contact from '../components/Contact';
+// import Contact from '../components/Contact';
 import Footer from '../components/Footer';
 import workon from '../images/work-on1.webp';
 import workon2 from '../images/work-on2.jpg';
@@ -645,7 +645,7 @@ const JobPage = () => {
           </div>
         </section>
 
-        <Contact />
+        {/* <Contact /> */}
         <Footer />
       </div>
     </>

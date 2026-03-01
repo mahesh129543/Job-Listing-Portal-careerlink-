@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { toast } from "react-toastify";
 import { Lock, KeyRound } from "lucide-react";
-import Contact from "../components/Contact";
+// import Contact from "../components/Contact";
 import Footer from "../components/Footer";
 import { axiosInstance } from "../config/axiosinstance";
 
@@ -362,7 +362,7 @@ const SettingsPage = () => {
         </div>
       </section>
 
-      <Contact />
+      {/* <Contact /> */}
       <Footer />
     </>
   );

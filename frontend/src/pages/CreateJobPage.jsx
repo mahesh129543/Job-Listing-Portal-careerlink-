@@ -1,5 +1,5 @@
 import Footer from '../components/Footer';
-import Contact from '../components/Contact';
+// import Contact from '../components/Contact';
 import { useState } from "react";
 import { useForm } from "react-hook-form";
 import { createJobpostApi } from '../apis/jobApi';
@@ -525,7 +525,7 @@ const CreateJobPage = () => {
           </form>
         </div>
 
-        <Contact />
+        {/* <Contact /> */}
         <Footer />
       </div>
     </>

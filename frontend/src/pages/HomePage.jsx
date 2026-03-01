@@ -2,7 +2,7 @@ import Homepng from '../images/Home-page1.webp'
 import { useEffect, useState } from "react";
 import { getAllJobApi } from '../apis/jobApi';
 import { Link } from "react-router";
-import Contact from '../components/Contact'
+// import Contact from '../components/Contact'
 import Footer from '../components/Footer'
 
 const styles = `
@@ -450,7 +450,7 @@ const HomePage = () => {
 
       </section>
 
-      <Contact />
+      {/* <Contact /> */}
       <Footer />
     </>
   );

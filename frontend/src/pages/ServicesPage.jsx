@@ -3,7 +3,7 @@ import image1 from '../images/service-page-1.avif'
 import image2 from '../images/service-page-2.png'
 import image3 from '../images/service-page-3.png'
 import Footer from '../components/Footer';
-import Contact from '../components/Contact';
+// import Contact from '../components/Contact';
 
 const ServicesPage = () => {
 
@@ -602,7 +602,7 @@ const ServicesPage = () => {
 
         </section>
 
-        <Contact />
+        {/* <Contact /> */}
         <Footer />
       </div>
     </>

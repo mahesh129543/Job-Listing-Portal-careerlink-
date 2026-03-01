@@ -2,7 +2,7 @@ import { useEffect, useState } from "react";
 import { getMyApplicantsApi } from "../apis/applicantsApi";
 import { Link } from "react-router";
 import Footer from '../components/Footer';
-import Contact from '../components/Contact';
+// import Contact from '../components/Contact';
 
 const ApplicantsPage = () => {
   const [applicants, setApplicants] = useState([]);
@@ -476,7 +476,7 @@ const ApplicantsPage = () => {
         </div>
       </div>
 
-      <Contact />
+      {/* <Contact /> */}
       <Footer />
     </>
   );
